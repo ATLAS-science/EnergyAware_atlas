@@ -1,0 +1,13 @@
+# One row per programme item of Energy-aware Systems. Read by tools/import_items.py.
+year	kind	title	people	source
+2010	session	Organizers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	talk	Organizing committee	Frank Bellosa [organizer]#b/FrankBellosa;Falko Dressler [organizer]#d/FalkoDressler;Dirk Timmermann [organizer]#31/178	https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	session	Papers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	paper	Plea for a Holistic Analysis of the Relationship between Information Technology and Carbon-Dioxide Emissions	Peter Marwedel#m/PeterMarwedel;Michael Engel#49/887	https://dblp.org/rec/conf/arcs/MarwedelE10
+2010	paper	Distributed Energy Measurements in WSN Testbeds with a Sensor Node Management Device (SNMD)	Anton Hergenroeder#78/7545;Joachim Wilke#66/9806;Detlev Meier#00/9806	https://dblp.org/rec/conf/arcs/HergenroederWM10
+2010	paper	CapLibrate: Self-Calibration of an Energy Harvesting Power Supply with Supercapacitors	Christian Renner#67/9143;Volker Turau#79/156	https://dblp.org/rec/conf/arcs/RennerT10
+2010	paper	Redundancy Aware Clustering via Centroid Localization Technique	Jakob Salzmann#08/1201;Ralf Behnke#88/4924-1;Dirk Timmermann#31/178	https://dblp.org/rec/conf/arcs/SalzmannBT10
+2010	paper	A Scheduling Approach for Efficient Utilization of Hardware-Driven Frequency Scaling	Jan Hendrik Schönherr#64/6391;Jan Richling#26/5912;Gero Mühl#17/6562;Matthias Werner#05/996-1	https://dblp.org/rec/conf/arcs/SchonherrRMW10
+2010	paper	Towards Power Consumption Reduction by User Behavior Monitoring at Application level	Imran Asad Gul#02/9807;Wilhelm Hasselbring#h/WilhelmHasselbring	https://dblp.org/rec/conf/arcs/GulH10
+2010	paper	Promoting Power to a First Class Metric in Network Simulations	Muhammad Hamad Alizai#20/2099;Georg Kunz#11/7545;Olaf Landsiedel#27/481;Klaus Wehrle#w/KlausWehrle	https://dblp.org/rec/conf/arcs/AlizaiKLW10
+2010	paper	Customized Duty Cycling with MacZ	Martin Winkler#32/8464;Dennis Christmann#00/7426;Marc Krämer#69/7424	https://dblp.org/rec/conf/arcs/WinklerCK10
