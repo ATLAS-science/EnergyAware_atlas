@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,session,Organizers,,,,energyaware2010.txt
+1,2010,talk,Organizing committee,Frank Bellosa (organizer); Falko Dressler (organizer); Dirk Timmermann (organizer),Organizers,,energyaware2010.txt
+1,2010,session,Papers,,,,energyaware2010.txt
+1,2010,paper,Plea for a Holistic Analysis of the Relationship between Information Technology and Carbon-Dioxide Emissions,Peter Marwedel; Michael Engel,Papers,,energyaware2010.txt
+1,2010,paper,Distributed Energy Measurements in WSN Testbeds with a Sensor Node Management Device (SNMD),Anton Hergenroeder; Joachim Wilke; Detlev Meier,Papers,,energyaware2010.txt
+1,2010,paper,CapLibrate: Self-Calibration of an Energy Harvesting Power Supply with Supercapacitors,Christian Renner; Volker Turau,Papers,,energyaware2010.txt
+1,2010,paper,Redundancy Aware Clustering via Centroid Localization Technique,Jakob Salzmann; Ralf Behnke; Dirk Timmermann,Papers,,energyaware2010.txt
+1,2010,paper,A Scheduling Approach for Efficient Utilization of Hardware-Driven Frequency Scaling,Jan Hendrik Schönherr; Jan Richling; Gero Mühl; Matthias Werner,Papers,,energyaware2010.txt
+1,2010,paper,Towards Power Consumption Reduction by User Behavior Monitoring at Application level,Imran Asad Gul; Wilhelm Hasselbring,Papers,,energyaware2010.txt
+1,2010,paper,Promoting Power to a First Class Metric in Network Simulations,Muhammad Hamad Alizai; Georg Kunz; Olaf Landsiedel; Klaus Wehrle,Papers,,energyaware2010.txt
+1,2010,paper,Customized Duty Cycling with MacZ,Martin Winkler; Dennis Christmann; Marc Krämer,Papers,,energyaware2010.txt

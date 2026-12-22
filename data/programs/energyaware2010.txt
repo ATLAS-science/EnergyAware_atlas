@@ -1,0 +1,14 @@
+# Energy-aware Systems 2010 (3rd Energy-aware Systems), held with ARCS 2010
+# source: https://dblp.org/db/conf/arcs/arcs2010w.html; https://dblp.org/rec/conf/arcs/MarwedelE10; https://dblp.org/rec/conf/arcs/HergenroederWM10; https://dblp.org/rec/conf/arcs/RennerT10; https://dblp.org/rec/conf/arcs/SalzmannBT10; https://dblp.org/rec/conf/arcs/SchonherrRMW10; https://dblp.org/rec/conf/arcs/GulH10; https://dblp.org/rec/conf/arcs/AlizaiKLW10; https://dblp.org/rec/conf/arcs/WinklerCK10 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Frank Bellosa {Frank Bellosa Dblpbxfrankbellosa} [organizer]; Falko Dressler {Falko Dressler Dblpdxfalkodressler} [organizer]; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi} [organizer]
+@session Papers | 
+Plea for a Holistic Analysis of the Relationship between Information Technology and Carbon-Dioxide Emissions | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}; Michael Engel {Michael Engel Dblpejxiih}
+Distributed Energy Measurements in WSN Testbeds with a Sensor Node Management Device (SNMD) | Anton Hergenroeder {Anton Hergenroeder Dblphixhfef}; Joachim Wilke {Joachim Wilke Dblpggxjiag}; Detlev Meier {Detlev Meier Dblpaaxjiag}
+CapLibrate: Self-Calibration of an Energy Harvesting Power Supply with Supercapacitors | Christian Renner {Christian Renner Dblpghxjbed}; Volker Turau {Volker Turau Dblphjxbfg}
+Redundancy Aware Clustering via Centroid Localization Technique | Jakob Salzmann {Jakob Salzmann Dblpaixbcab}; Ralf Behnke {Ralf Behnke Dblpiixejceyb}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}
+A Scheduling Approach for Efficient Utilization of Hardware-Driven Frequency Scaling | Jan Hendrik Schönherr {Jan Hendrik Schönherr Dblpgexgdjb}; Jan Richling {Jan Richling Dblpcgxfjbc}; Gero Mühl {Gero Mühl Dblpbhxgfgc}; Matthias Werner {Matthias Werner Dblpafxjjgyb}
+Towards Power Consumption Reduction by User Behavior Monitoring at Application level | Imran Asad Gul {Imran Asad Gul Dblpacxjiah}; Wilhelm Hasselbring {Wilhelm Hasselbring Dblphxwilhelmhasselbring}
+Promoting Power to a First Class Metric in Network Simulations | Muhammad Hamad Alizai {Muhammad Hamad Alizai Dblpcaxcajj}; Georg Kunz {Georg Kunz Dblpbbxhfef}; Olaf Landsiedel {Olaf Landsiedel Dblpchxeib}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+Customized Duty Cycling with MacZ | Martin Winkler {Martin Winkler Dblpdcxiege}; Dennis Christmann {Dennis Christmann Dblpaaxhecg}; Marc Krämer {Marc Krämer Dblpgjxhece}

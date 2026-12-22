@@ -1,0 +1,26 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dirk-timmermann-dblpdbxbhi,Dirk Timmermann,,1,0,0,0,0,1,0,2010,2010,2010,2,3,high,one spelling of the name
+name:anton-hergenroeder-dblphixhfef,Anton Hergenroeder,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:christian-renner-dblpghxjbed,Christian Renner,,1,0,0,0,0,0,0,2010,2010,2010,1,5,high,one spelling of the name
+name:dennis-christmann-dblpaaxhecg,Dennis Christmann,,1,0,0,0,0,0,0,2010,2010,2010,2,4,high,one spelling of the name
+name:detlev-meier-dblpaaxjiag,Detlev Meier,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:georg-kunz-dblpbbxhfef,Georg Kunz,,1,0,0,0,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:gero-muhl-dblpbhxgfgc,Gero Mühl,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:imran-asad-gul-dblpacxjiah,Imran Asad Gul,,1,0,0,0,0,0,0,2010,2010,2010,1,6,high,one spelling of the name
+name:jakob-salzmann-dblpaixbcab,Jakob Salzmann,,1,0,0,0,0,0,0,2010,2010,2010,2,3,high,one spelling of the name
+name:jan-hendrik-schonherr-dblpgexgdjb,Jan Hendrik Schönherr,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:jan-richling-dblpcgxfjbc,Jan Richling,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:joachim-wilke-dblpggxjiag,Joachim Wilke,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:klaus-wehrle-dblpwxklauswehrle,Klaus Wehrle,,1,0,0,0,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:marc-kramer-dblpgjxhece,Marc Krämer,,1,0,0,0,0,0,0,2010,2010,2010,2,4,high,one spelling of the name
+name:martin-winkler-dblpdcxiege,Martin Winkler,,1,0,0,0,0,0,0,2010,2010,2010,2,4,high,one spelling of the name
+name:matthias-werner-dblpafxjjgyb,Matthias Werner,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:michael-engel-dblpejxiih,Michael Engel,,1,0,0,0,0,0,0,2010,2010,2010,1,7,high,one spelling of the name
+name:muhammad-hamad-alizai-dblpcaxcajj,Muhammad Hamad Alizai,,1,0,0,0,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:olaf-landsiedel-dblpchxeib,Olaf Landsiedel,,1,0,0,0,0,0,0,2010,2010,2010,3,1,high,one spelling of the name
+name:peter-marwedel-dblpmxpetermarwedel,Peter Marwedel,,1,0,0,0,0,0,0,2010,2010,2010,1,7,high,one spelling of the name
+name:ralf-behnke-dblpiixejceyb,Ralf Behnke,,1,0,0,0,0,0,0,2010,2010,2010,2,3,high,one spelling of the name
+name:volker-turau-dblphjxbfg,Volker Turau,,1,0,0,0,0,0,0,2010,2010,2010,1,5,high,one spelling of the name
+name:wilhelm-hasselbring-dblphxwilhelmhasselbring,Wilhelm Hasselbring,,1,0,0,0,0,0,0,2010,2010,2010,1,6,high,one spelling of the name
+name:falko-dressler-dblpdxfalkodressler,Falko Dressler,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:frank-bellosa-dblpbxfrankbellosa,Frank Bellosa,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
